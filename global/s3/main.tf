@@ -39,11 +39,10 @@ resource "aws_s3_bucket_public_access_block" "public_access" {
 
 terraform {
   backend "s3" {
-    key = "global/s3/terraform.tfstate"
+    bucket       = "terraform-up-and-running-state-1447"
+    region       = "us-east-2"
+    use_lockfile = true
+    encrypt      = true
+    key          = "global/s3/terraform.tfstate"
   }
-}
-
-output "s3_bucket_arn" {
-  value       = aws_s3_bucket.terraform_state.arn
-  description = "The ARN of the S3 bucket"
 }
