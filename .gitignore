@@ -1,0 +1,41 @@
+# Local .terraform directories (providers, modules, plugins)
+.terraform/
+
+# State files — never commit these (local or accidental)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which often contain sensitive data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are usually used for local dev
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Lock info from concurrent runs
+.terraform.tfstate.lock.info
+
+# Plan files
+*.tfplan
+*tfplan*
+plan.out
+
+# Editor / OS junk
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
